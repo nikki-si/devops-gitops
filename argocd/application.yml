@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: http://172.20.0.2:8080/devops-gitops.git
+    repoURL: https://github.com/nikki-si/devops-gitops.git
     targetRevision: main
     path: k8s
   destination:
